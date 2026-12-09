@@ -5,20 +5,28 @@ title: NFC Wallet — Privacy Policy
 
 # NFC Wallet — Privacy Policy
 
-_Effective date: 9 December 2026 · Applies to: NFC Wallet for Android (package `com.nfcwallet.app`), version 1.0.0 and later_
+_Effective date: 9 December 2026 (updated for version 1.1.0) · Applies to: NFC Wallet for Android (package `com.nfcwallet.app`)_
 
-NFC Wallet is a local-first NFC toolkit. This policy explains what the app does with information. The short version: **the app does not collect, transmit or share any data. Everything it stores stays on your phone.**
+NFC Wallet is a local-first NFC toolkit. This policy explains what the app does with information. The short version: **your cards, scans, backups and settings never leave your phone.** From version 1.1.0 the app shows one small ad banner, provided by Google AdMob; Google collects some device data to serve it (see section 2).
 
 ## 1. Who we are
 
 NFC Wallet is published by **Anand Vaidya**. Questions about this policy: **anand.svaidya24@gmail.com**.
 
-## 2. Data we collect
+## 2. Data collected
 
-**None.** The developer receives no data from the app:
+**The developer receives no data from the app.** There are no accounts, no sign-in, no analytics and no crash reporting run by the developer.
 
-- The app does not request the Android `INTERNET` permission, so it cannot connect to any server.
-- There are no accounts, no sign-in, no analytics, no advertising, no crash reporting and no third-party SDKs that collect data.
+**Advertising (version 1.1.0 and later).** The app shows a single banner on the Explore page using the Google Mobile Ads SDK (AdMob). The app requests the `INTERNET` permission only for this. The app's own code makes no network connections and never passes card, scan, backup or settings data to the ads SDK.
+
+To serve and measure ads, Google may collect:
+
+- the device's advertising ID,
+- IP address and approximate location derived from it,
+- device and app information (model, OS version, app version, language),
+- ad interactions (views, taps) and diagnostics.
+
+Google uses this as described in its policy: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Where the law requires it (for example in the EEA, UK and Switzerland), the app asks for your consent through Google's consent message before any ad is requested, and you can change your choice later in **Settings → Ad privacy choices**. You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's Google settings.
 
 ## 3. Information stored on your device
 
@@ -49,20 +57,21 @@ You can create an encrypted backup file yourself (**Settings → Export encrypte
 | Biometric / fingerprint | Optional app lock |
 | Vibrate | Haptic feedback, and the optional "vibrate" workflow action |
 | Run at startup (`RECEIVE_BOOT_COMPLETED`) | Refreshing home-screen widgets after a restart |
+| Internet, network state, advertising ID (`INTERNET`, `ACCESS_NETWORK_STATE`, `AD_ID`) | Used only by the Google Mobile Ads SDK to show the ad banner |
 
 The app declares which other apps it may open (for "open app" automations). It does not read your list of installed apps.
 
 ## 6. NFC and card data
 
-The app only reads tags that you deliberately hold to your phone. It does not bypass card security, and it does not copy payment, transit or protected access credentials. Data read from a tag is never sent anywhere.
+The app only reads tags that you deliberately hold to your phone. It does not bypass card security, and it does not copy payment, transit or protected access credentials. Data read from a tag is never sent anywhere, including to the ads SDK.
 
 ## 7. Children
 
-The app is not directed at children and collects no personal information from anyone.
+The app is not directed at children. The developer collects no personal information from anyone; ad data collection by Google is described in section 2.
 
 ## 8. Changes
 
-If this policy changes, the new version will be published at this address with a new effective date. Any change that would collect data would also need a new app version and an updated Play Store data-safety declaration.
+If this policy changes, the new version will be published at this address with a new effective date. Any change to what data is collected also comes with a new app version and an updated Play Store data-safety declaration.
 
 ## 9. Contact
 
